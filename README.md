@@ -45,7 +45,7 @@ For immediate local testing and debugging of the dashboard interface, a `data/ra
 
 ##  Cloud Architecture Overview
 
-![AWS_Architecture](https://git.arts.ac.uk/storage/user/1197/files/1c310b00-1247-48e2-933f-4579ede3edc3?token=AAAAJLJZ65BQHSQJTKCB2ILLGIHJA<img width="1230" height="956" alt="image" src="https://github.com/user-attachments/assets/1cafd688-b5ac-46c7-89b5-9775d75ce7a1" />
+![AWS_Architecture](<img width="1230" height="956" alt="image" src="https://github.com/user-attachments/assets/1cafd688-b5ac-46c7-89b5-9775d75ce7a1" />
 )
 
 The system is fully decoupled into functional cloud layers to optimise financial overhead and computational scale:
